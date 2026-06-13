@@ -142,8 +142,8 @@ h3 {
 }
 
 .social-links a:hover {
-    border-left: 3px solid #ff003c;
-    color: #ff003c;
+    border-left: 3px solid #11098a;
+    color: #090b80;
 }
 
 /* FOOTER */
@@ -154,4 +154,4 @@ footer {
     color: #555;
     background-color: #0a0a0a;
     border-top: 1px solid #111;
-}
+}git add .
